@@ -1,8 +1,19 @@
 # Histoires du Soir
 
-Application mobile (Flutter, iOS + Android) d'histoires du soir personnalisées par IA, pour les
-enfants de 3 à 8 ans. Cahier des charges : `INTAKE.md` · état du projet : `PROJECT_STATE.md` ·
-documentation : `docs/`.
+**Une histoire personnalisée pour chaque enfant, chaque soir.** → [Site de l'application](https://kelenix.github.io/histoires-du-soir-site/)
+
+<img src="docs/design/captures/inc-1-accueil.png" width="24%" alt="Accueil"> <img src="docs/design/captures/inc-1-themes.png" width="24%" alt="Choix du thème"> <img src="docs/design/captures/inc-6-e3-options-heros-du-theme.png" width="24%" alt="Préparation de l'histoire"> <img src="docs/design/captures/inc-7-histoire-noel.png" width="24%" alt="Lecture d'une histoire">
+
+Trouver une nouvelle histoire tous les soirs n'est pas simple. L'application en écrit une en quelques secondes pour les enfants de 3 à 8 ans, à lire ensemble ou à écouter.
+
+- **Sur mesure** : un thème, un héros, une durée, et une situation de la vie de l'enfant.
+- **À écouter** : plusieurs voix et une lecture douce.
+- **Sûre** : ni publicité ni lien extérieur dans l'espace Enfant ; achats et réglages dans l'Espace Parents.
+- **Discrète** : le prénom de l'enfant n'est jamais envoyé à l'IA.
+
+**Technologies** : Flutter (Android, iOS), Riverpod, Supabase, Claude (Anthropic).
+
+Cahier des charges : [`INTAKE.md`](INTAKE.md) · Avancement : [`PROJECT_STATE.md`](PROJECT_STATE.md) · Documentation : [`docs/`](docs)
 
 ## Prérequis (poste Windows)
 
@@ -109,3 +120,7 @@ dart run flutter_launcher_icons
 ```powershell
 dart run flutter_native_splash:create
 ```
+
+## Licence
+
+© 2026 Djouaka Kelefack Lionel (Kelenix). Tous droits réservés, voir [LICENSE](LICENSE).
