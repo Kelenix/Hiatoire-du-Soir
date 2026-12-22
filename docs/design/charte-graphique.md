@@ -1,7 +1,7 @@
 # Charte graphique — Histoires du Soir
 
 > **Source de vérité visuelle : [`brand-kit.webp`](brand-kit.webp)**, fourni le 20/11/2026 (même image
-> en PNG, de meilleure qualité, à la racine du projet : `Kit Identità Dreamy di Histoires du Soir.png`).
+> en PNG, de meilleure qualité, dans ce dossier : `kit-identite-dreamy.png`).
 > L'application doit le reproduire **à l'identique**. Les couleurs officielles sont les valeurs
 > écrites dans le kit ; les valeurs dérivées ont été mesurées au pixel sur l'image (1536 × 1024).
 > Toute valeur visuelle passe par le thème Flutter : aucune couleur ni taille en dur dans les widgets.
